@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ÉLAN MODE — modern fashion and everyday essentials.">
+  <title>About Us | ÉLAN MODE</title>
+  <link rel="icon" type="image/x-icon" href="images/EMLOGO.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .typewriter-heading {
+      min-height: 1.2em;
+    }
+
+    .typewriter-heading::after {
+      content: "";
+      display: inline-block;
+      width: 2px;
+      height: 0.85em;
+      background-color: var(--taupe);
+      margin-left: 6px;
+      vertical-align: -0.08em;
+      animation: blinkCursor 0.8s steps(2, start) infinite;
+    }
+
+    .typewriter-heading.done::after {
+      animation: blinkCursor 0.8s steps(2, start) 3 forwards;
+    }
+
+    @keyframes blinkCursor {
+      to {
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="announcement">Complimentary delivery on orders over RM150 · Discover the new collection</div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html" aria-label="ÉLAN MODE home">
+        <img class="brand-mark" src="images/elan-mark.svg" alt="ÉLAN MODE logo">
+        <span>ÉLAN MODE<small>DEFINE YOUR OWN STYLE</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="men.html">Men</a></li>
+        <li><a href="women.html">Women</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <form class="nav-search" action="search.html" method="get">
+          <input type="search" name="q" placeholder="Search styles..." aria-label="Search products">
+          <button type="submit" aria-label="Submit search">⌕</button>
+        </form>
+        <button class="login-button" data-open-login>Login</button>
+        <button class="cart-button" data-open-cart>Bag <span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero about-hero-dark">
+      <div class="container reveal">
+        <span class="eyebrow">The story behind the style</span>
+        <h1 id="aboutTypewriter" class="typewriter-heading" aria-label="About ÉLAN MODE">About ÉLAN MODE</h1>
+        <p>We believe great style begins with feeling comfortable, confident and true to yourself.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split reveal">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85" alt="Fashion editorial portrait">
+        <div class="split-copy">
+          <span class="eyebrow">Our story</span>
+          <h2>Made for the way you move.</h2>
+          <p>ÉLAN MODE is a fictional Malaysian fashion company established in 2022. We focus on modern, comfortable and versatile clothing for people who express their personalities through fashion.</p>
+          <p>Our collections include everyday essentials, contemporary streetwear and accessories. Through our online platform, we aim to make discovering personal style simple and enjoyable.</p>
+          <p>For this IMD318 project, ÉLAN MODE is presented as a medium-sized fashion retailer with a customer-focused digital experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">What guides us</span>
+          <h2>Our Purpose</h2>
+        </div>
+        <div class="values-grid">
+          <div class="value-card reveal">
+            <span class="number">01</span>
+            <h3>Our Mission</h3>
+            <p>To provide stylish, comfortable and accessible fashion that allows people to express their individuality.</p>
+          </div>
+          <div class="value-card reveal">
+            <span class="number">02</span>
+            <h3>Our Vision</h3>
+            <p>To become a recognized contemporary fashion brand that inspires confidence and creativity through everyday clothing.</p>
+          </div>
+          <div class="value-card reveal">
+            <span class="number">03</span>
+            <h3>Our Values</h3>
+            <p>Creativity, quality, confidence, inclusivity and customer satisfaction guide the way we design our brand experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split reveal">
+        <div class="split-copy">
+          <span class="eyebrow">Why ÉLAN MODE</span>
+          <h2>Considered style.<br>Everyday ease.</h2>
+          <p>We focus on versatile pieces, clear product information and a straightforward online shopping journey. Our goal is to make fashion feel personal, practical and welcoming.</p>
+          <a class="btn" href="men.html">Explore the collections</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Fashion collection">
+      </div>
+    </section>
+  </main>
+
+  <section class="newsletter">
+    <div class="container">
+      <h2>Stay in Style</h2>
+      <p>Join our community for collection updates and style inspiration.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+      <p aria-live="polite" style="margin-top:12px"></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">ÉLAN MODE</div>
+          <p>Modern essentials for everyday confidence. Discover clothing that reflects your individuality.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="sitemap.html">Sitemap</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#faq">FAQs</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+            <li><a href="contact.html">Shipping Information</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="mailto:hello@elanmode.example">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ÉLAN MODE. Fictional student project.</span>
+        <span>Designed with confidence · Kuala Lumpur, Malaysia</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" data-close-login aria-label="Close login">×</button>
+      <span class="eyebrow">Welcome back</span>
+      <h2 id="loginTitle">Member Login</h2>
+      <p>This is a front-end demonstration for the IMD318 project.</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Email address</label>
+          <input id="loginEmail" type="email" required placeholder="name@example.com">
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" required minlength="4" placeholder="Enter any 4+ characters">
+        </div>
+        <button class="btn" type="submit">Sign in</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <div class="cart-drawer">
+    <div class="cart-backdrop" data-close-cart></div>
+    <aside class="cart-panel" aria-label="Shopping bag">
+      <div class="cart-head">
+        <h2>Your Bag</h2>
+        <button class="close-cart" data-close-cart aria-label="Close bag">×</button>
+      </div>
+      <div class="cart-items"></div>
+      <div class="cart-total">
+        <div>
+          <span>Subtotal</span>
+          <span class="cart-total-value">RM0.00</span>
+        </div>
+        <p style="font-size:11px;color:#777;margin-bottom:15px">Demo shopping cart. No payment is collected.</p>
+        <button class="btn" style="width:100%" onclick="alert('Thank you for exploring ÉLAN MODE. Checkout is a demonstration only.')">Proceed to checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" role="status"></div>
+  <script src="js/script.js"></script>
+  <script>
+    (function () {
+      const heading = document.getElementById('aboutTypewriter');
+      if (!heading) return;
+
+      const text = heading.textContent.trim();
+      heading.textContent = '';
+
+      let index = 0;
+      const speed = 85;
+
+      function typeCharacter() {
+        if (index < text.length) {
+          heading.textContent += text.charAt(index);
+          index++;
+          setTimeout(typeCharacter, speed);
+        } else {
+          heading.classList.add('done');
+        }
+      }
+
+      setTimeout(typeCharacter, 250);
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ÉLAN MODE — modern fashion and everyday essentials.">
+  <title>Contact Us | ÉLAN MODE</title>
+  <link rel="icon" type="image/x-icon" href="images/EMLOGO.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="announcement">Complimentary delivery on orders over RM150 · Discover the new collection</div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html" aria-label="ÉLAN MODE home">
+        <img class="brand-mark" src="images/elan-mark.svg" alt="ÉLAN MODE logo">
+        <span>ÉLAN MODE<small>DEFINE YOUR OWN STYLE</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="men.html">Men</a></li>
+        <li><a href="women.html">Women</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <form class="nav-search" action="search.html" method="get">
+          <input type="search" name="q" placeholder="Search styles..." aria-label="Search products">
+          <button type="submit" aria-label="Submit search">⌕</button>
+        </form>
+        <button class="login-button" data-open-login>Login</button>
+        <button class="cart-button" data-open-cart>Bag <span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow">We're here to help</span>
+        <h1>Contact Us</h1>
+        <p>Have a question about our collections or your shopping experience? We'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-details reveal">
+          <span class="eyebrow">Get in touch</span>
+          <h2>Let's talk style.</h2>
+          <p>Our customer care team is ready to help with product information and general enquiries.</p>
+          <div class="contact-item">
+            <strong>Email</strong>
+            <span>sazzz@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <strong>Phone</strong>
+            <span>+60 12-345 6789 (fictional)</span>
+          </div>
+          <div class="contact-item">
+            <strong>Location</strong>
+            <span>Kuala Lumpur, Malaysia (fictional headquarters)</span>
+          </div>
+          <div class="contact-item">
+            <strong>Opening hours</strong>
+            <span>Monday – Friday · 9:00 AM – 5:00 PM</span>
+          </div>
+        </div>
+
+        <div class="form-panel reveal">
+          <h2>Send us a message</h2>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full name *</label>
+                <input id="fullName" name="fullName" required placeholder="Your name">
+              </div>
+              <div class="form-group">
+                <label for="email">Email address *</label>
+                <input id="email" name="email" type="email" required placeholder="name@example.com">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" required>
+                <option value="">Choose a subject</option>
+                <option>Product enquiry</option>
+                <option>Order support</option>
+                <option>General feedback</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" required minlength="10" placeholder="How can we help?"></textarea>
+            </div>
+            <button class="btn" type="submit">Send message ↗</button>
+            <p class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">A little help</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How can I place an order? <span>＋</span></button>
+            <div class="faq-answer">Browse a collection, select “Add to bag” and view your shopping bag. Checkout is a demonstration feature in this student website.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Do you offer delivery? <span>＋</span></button>
+            <div class="faq-answer">The fictional company concept offers delivery within Malaysia. Delivery arrangements are illustrative and are not connected to a real courier service.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Can I change or return an item? <span>＋</span></button>
+            <div class="faq-answer">For this project, customers are encouraged to contact the customer care team for assistance with a product enquiry or return request.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Are the products and prices real? <span>＋</span></button>
+            <div class="faq-answer">No. ÉLAN MODE is a fictional company created for an academic website project. All products and prices are examples.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="newsletter">
+    <div class="container">
+      <h2>Stay in Style</h2>
+      <p>Join our community for collection updates and style inspiration.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+      <p aria-live="polite" style="margin-top:12px"></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">ÉLAN MODE</div>
+          <p>Modern essentials for everyday confidence. Discover clothing that reflects your individuality.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="sitemap.html">Sitemap</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#faq">FAQs</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+            <li><a href="contact.html">Shipping Information</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="mailto:hello@elanmode.example">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ÉLAN MODE. Fictional student project.</span>
+        <span>Designed with confidence · Kuala Lumpur, Malaysia</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" data-close-login aria-label="Close login">×</button>
+      <span class="eyebrow">Welcome back</span>
+      <h2 id="loginTitle">Member Login</h2>
+      <p>This is a front-end demonstration for the IMD318 project.</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Email address</label>
+          <input id="loginEmail" type="email" required placeholder="name@example.com">
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" required minlength="4" placeholder="Enter any 4+ characters">
+        </div>
+        <button class="btn" type="submit">Sign in</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <div class="cart-drawer">
+    <div class="cart-backdrop" data-close-cart></div>
+    <aside class="cart-panel" aria-label="Shopping bag">
+      <div class="cart-head">
+        <h2>Your Bag</h2>
+        <button class="close-cart" data-close-cart aria-label="Close bag">×</button>
+      </div>
+      <div class="cart-items"></div>
+      <div class="cart-total">
+        <div>
+          <span>Subtotal</span>
+          <span class="cart-total-value">RM0.00</span>
+        </div>
+        <p style="font-size:11px;color:#777;margin-bottom:15px">Demo shopping cart. No payment is collected.</p>
+        <button class="btn" style="width:100%" onclick="alert('Thank you for exploring ÉLAN MODE. Checkout is a demonstration only.')">Proceed to checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" role="status"></div>
+  <script src="js/script.js"></script>
+
+</body>
+</html>

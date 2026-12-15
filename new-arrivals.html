@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ÉLAN MODE — modern fashion and everyday essentials.">
+  <title>New Arrivals | ÉLAN MODE</title>
+  <link rel="icon" type="image/x-icon" href="images/EMLOGO.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .product-image img {
+      cursor: zoom-in;
+    }
+    .qv-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 18, 18, 0.75);
+      backdrop-filter: blur(4px);
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .qv-backdrop.open {
+      display: flex;
+    }
+    .qv-dialog {
+      position: relative;
+      background: #fff;
+      width: 100%;
+      max-width: 820px;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    }
+    .qv-media {
+      background: #f5f3ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-height: 520px;
+      overflow: hidden;
+    }
+    .qv-media img {
+      width: 100%;
+      height: 100%;
+      max-height: 520px;
+      object-fit: cover;
+      display: block;
+    }
+    .qv-details {
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .qv-category {
+      font-size: 11px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #777;
+      margin-bottom: 8px;
+    }
+    .qv-title {
+      font-size: 26px;
+      margin: 0 0 8px;
+      line-height: 1.25;
+    }
+    .qv-subtitle {
+      font-size: 14px;
+      color: #666;
+      margin: 0 0 18px;
+    }
+    .qv-price {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .qv-desc {
+      font-size: 14px;
+      line-height: 1.65;
+      color: #444;
+      margin-bottom: 24px;
+      padding-top: 16px;
+      border-top: 1px solid #ece9e2;
+    }
+    .qv-counter {
+      font-size: 12px;
+      color: #888;
+      margin-top: 16px;
+    }
+    .qv-close {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border: 0;
+      background: rgba(255, 255, 255, 0.9);
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 5;
+    }
+    .qv-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 38px;
+      height: 38px;
+      border: 0;
+      background: rgba(255, 255, 255, 0.92);
+      color: #171717;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+    .qv-nav:hover, .qv-close:hover {
+      background: #171717;
+      color: #fff;
+    }
+    .qv-prev { left: 12px; }
+    .qv-next { right: 12px; }
+
+    @media (max-width: 720px) {
+      .qv-dialog {
+        grid-template-columns: 1fr;
+        max-height: 90vh;
+        overflow-y: auto;
+      }
+      .qv-media {
+        max-height: 300px;
+      }
+      .qv-details {
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="announcement">Complimentary delivery on orders over RM150 · Discover the new collection</div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html" aria-label="ÉLAN MODE home">
+        <img class="brand-mark" src="images/elan-mark.svg" alt="ÉLAN MODE logo">
+        <span>ÉLAN MODE<small>DEFINE YOUR OWN STYLE</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="men.html">Men</a></li>
+        <li><a href="women.html">Women</a></li>
+        <li><a href="new-arrivals.html" class="active">New Arrivals</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <form class="nav-search" action="search.html" method="get">
+          <input type="search" name="q" placeholder="Search styles..." aria-label="Search products">
+          <button type="submit" aria-label="Submit search">⌕</button>
+        </form>
+        <button class="login-button" data-open-login>Login</button>
+        <button class="cart-button" data-open-cart>Bag <span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section class="page-hero new-arrivals-hero-sage">
+      <div class="container reveal">
+        <span class="eyebrow">Just landed</span>
+        <h1>New Arrivals</h1>
+        <p>Fresh perspectives for your everyday wardrobe. Discover the latest ÉLAN MODE collection.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">The latest edit</span>
+          <h2>Fresh Styles. Fresh Confidence.</h2>
+          <p>New pieces selected for versatility, comfort and modern style.</p>
+        </div>
+
+        <div class="product-grid filtered">
+          <article class="product-card reveal" data-category="tops" data-name="Modern Everyday Tee" data-price="49" data-description="Crafted from breathable 240gsm combed cotton with a dropped shoulder silhouette for effortless all-day comfort.">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80" alt="Modern Everyday Tee" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Modern Everyday Tee</h3>
+              <p>New season · White</p>
+              <div class="product-bottom">
+                <span class="price">RM49.00</span>
+                <button class="add-btn">Add to bag +</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="layers" data-name="The Weekend Layer" data-price="85" data-description="Loopback cotton crewneck sweatshirt washed for a lived-in softness and finished with classic ribbed trims.">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=700&q=80" alt="The Weekend Layer" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>The Weekend Layer</h3>
+              <p>New season · Grey</p>
+              <div class="product-bottom">
+                <span class="price">RM85.00</span>
+                <button class="add-btn">Add to bag +</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="bottoms" data-name="Relaxed Denim" data-price="89" data-description="Mid-rise straight-leg jeans crafted from 100% cotton non-stretch denim washed for a soft vintage feel.">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=80" alt="Relaxed Denim" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Relaxed Denim</h3>
+              <p>Just arrived · Blue</p>
+              <div class="product-bottom">
+                <span class="price">RM89.00</span>
+                <button class="add-btn">Add to bag +</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="layers" data-name="Minimalist Jacket" data-price="119" data-description="Clean-lined water-resistant outer layer with a concealed zip placket and structured collar for versatile styling.">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80" alt="Minimalist Jacket" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Minimalist Jacket</h3>
+              <p>Just arrived · Black</p>
+              <div class="product-bottom">
+                <span class="price">RM119.00</span>
+                <button class="add-btn">Add to bag +</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo">
+      <span class="eyebrow">Your wardrobe, refreshed</span>
+      <h2>Find your next favourite.</h2>
+      <p>Explore more from our men's and women's collections.</p>
+      <a href="men.html" class="btn btn-light">Shop collections</a>
+    </section>
+  </main>
+
+  <section class="newsletter">
+    <div class="container">
+      <h2>Stay in Style</h2>
+      <p>Join our community for collection updates and style inspiration.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+      <p aria-live="polite" style="margin-top:12px"></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">ÉLAN MODE</div>
+          <p>Modern essentials for everyday confidence. Discover clothing that reflects your individuality.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="sitemap.html">Sitemap</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#faq">FAQs</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+            <li><a href="contact.html">Shipping Information</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="mailto:hello@elanmode.example">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ÉLAN MODE. Fictional student project.</span>
+        <span>Designed with confidence · Kuala Lumpur, Malaysia</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="qv-backdrop" id="productQuickView" aria-hidden="true">
+    <div class="qv-dialog" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+      <button type="button" class="qv-close" id="qvClose" aria-label="Close product view">×</button>
+      <button type="button" class="qv-nav qv-prev" id="qvPrev" aria-label="Previous product">‹</button>
+      <button type="button" class="qv-nav qv-next" id="qvNext" aria-label="Next product">›</button>
+
+      <div class="qv-media">
+        <img id="qvImg" src="" alt="">
+      </div>
+
+      <div class="qv-details">
+        <span class="qv-category" id="qvCategory"></span>
+        <h2 class="qv-title" id="qvTitle"></h2>
+        <p class="qv-subtitle" id="qvSubtitle"></p>
+        <div class="qv-price" id="qvPrice"></div>
+        <p class="qv-desc" id="qvDesc"></p>
+        <button type="button" class="btn" id="qvAddBtn">Add to bag +</button>
+        <span class="qv-counter" id="qvCounter"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" data-close-login aria-label="Close login">×</button>
+      <span class="eyebrow">Welcome back</span>
+      <h2 id="loginTitle">Member Login</h2>
+      <p>This is a front-end demonstration for the IMD318 project.</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Email address</label>
+          <input id="loginEmail" type="email" required placeholder="name@example.com">
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" required minlength="4" placeholder="Enter any 4+ characters">
+        </div>
+        <button class="btn" type="submit">Sign in</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <div class="cart-drawer">
+    <div class="cart-backdrop" data-close-cart></div>
+    <aside class="cart-panel" aria-label="Shopping bag">
+      <div class="cart-head">
+        <h2>Your Bag</h2>
+        <button class="close-cart" data-close-cart aria-label="Close bag">×</button>
+      </div>
+      <div class="cart-items"></div>
+      <div class="cart-total">
+        <div>
+          <span>Subtotal</span>
+          <span class="cart-total-value">RM0.00</span>
+        </div>
+        <p style="font-size:11px;color:#777;margin-bottom:15px">Demo shopping cart. No payment is collected.</p>
+        <button class="btn" style="width:100%" onclick="alert('Thank you for exploring ÉLAN MODE. Checkout is a demonstration only.')">Proceed to checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" role="status"></div>
+  <script src="js/script.js"></script>
+  <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll('.product-card'));
+      const modal = document.getElementById('productQuickView');
+      const qvImg = document.getElementById('qvImg');
+      const qvCategory = document.getElementById('qvCategory');
+      const qvTitle = document.getElementById('qvTitle');
+      const qvSubtitle = document.getElementById('qvSubtitle');
+      const qvPrice = document.getElementById('qvPrice');
+      const qvDesc = document.getElementById('qvDesc');
+      const qvAddBtn = document.getElementById('qvAddBtn');
+      const qvCounter = document.getElementById('qvCounter');
+      const qvClose = document.getElementById('qvClose');
+      const qvPrev = document.getElementById('qvPrev');
+      const qvNext = document.getElementById('qvNext');
+
+      if (!cards.length || !modal) return;
+
+      let currentIndex = 0;
+
+      function getVisibleCards() {
+        return cards.filter(card => card.offsetParent !== null);
+      }
+
+      function renderProduct(index) {
+        const visible = getVisibleCards();
+        if (!visible.length) return;
+        currentIndex = (index + visible.length) % visible.length;
+        const card = visible[currentIndex];
+
+        const img = card.querySelector('.product-image img');
+        const title = card.dataset.name || card.querySelector('h3')?.textContent || '';
+        const subtitle = card.querySelector('.product-info p')?.textContent || '';
+        const priceText = card.querySelector('.price')?.textContent || `RM${Number(card.dataset.price || 0).toFixed(2)}`;
+        const category = card.dataset.category || 'Collection';
+        const description = card.dataset.description || 'Designed with modern proportions and breathable everyday comfort by ÉLAN MODE.';
+
+        qvImg.src = img ? img.src : '';
+        qvImg.alt = img ? img.alt : title;
+        qvCategory.textContent = category;
+        qvTitle.textContent = title;
+        qvSubtitle.textContent = subtitle;
+        qvPrice.textContent = priceText;
+        qvDesc.textContent = description;
+        qvCounter.textContent = `Piece ${currentIndex + 1} of ${visible.length}`;
+
+        qvAddBtn.onclick = () => {
+          const originalAddBtn = card.querySelector('.add-btn');
+          if (originalAddBtn) originalAddBtn.click();
+        };
+      }
+
+      function openModal(card) {
+        const visible = getVisibleCards();
+        const idx = visible.indexOf(card);
+        renderProduct(idx >= 0 ? idx : 0);
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      cards.forEach(card => {
+        const imgWrap = card.querySelector('.product-image');
+        if (imgWrap) {
+          imgWrap.addEventListener('click', () => openModal(card));
+        }
+      });
+
+      qvPrev.addEventListener('click', () => renderProduct(currentIndex - 1));
+      qvNext.addEventListener('click', () => renderProduct(currentIndex + 1));
+      qvClose.addEventListener('click', closeModal);
+
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!modal.classList.contains('open')) return;
+        if (e.key === 'Escape') closeModal();
+        if (e.key === 'ArrowLeft') renderProduct(currentIndex - 1);
+        if (e.key === 'ArrowRight') renderProduct(currentIndex + 1);
+      });
+    })();
+  </script>
+
+</body>
+</html>
